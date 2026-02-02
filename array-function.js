@@ -27,3 +27,9 @@ const overview = () =>{
 }
 const outputCheck= overview();
 console.log(outputCheck)
+
+// anonymus Function (no function name)
+
+document.getElementById('').addEventListener('click', ()=>{
+
+})
